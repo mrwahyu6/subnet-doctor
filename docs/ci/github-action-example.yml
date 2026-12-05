@@ -1,0 +1,13 @@
+# .github/workflows/subnet-health.yml — run subnet-doctor every hour and fail on errors.
+name: subnet-health
+on:
+  schedule: [{ cron: "0 * * * *" }]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "subnet-doctor[live] @ git+https://github.com/OWNER/subnet-doctor"
+      - run: subnet-doctor check --netuid ${{ vars.NETUID || 1 }} -f md --fail-on error >> "$GITHUB_STEP_SUMMARY"

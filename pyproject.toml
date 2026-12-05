@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnet-doctor"
+version = "0.1.0"
+description = "Read-only health checks, weight-copy detection, Yuma-style vtrust estimates and diffs for Bittensor subnets."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+live = ["bittensor>=11"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+subnet-doctor = "subnet_doctor.cli:main"
+
+[tool.setuptools]
+packages = ["subnet_doctor"]
+
+[tool.pytest.ini_options]
+markers = ["live: hits a public Bittensor RPC (deselect with -m 'not live')"]
+addopts = "-m 'not live'"

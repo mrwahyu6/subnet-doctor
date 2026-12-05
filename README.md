@@ -1,5 +1,7 @@
 # subnet-doctor
 
+🎬 **Demo & pitch video (2:53):** [watch in browser](https://github.com/mrwahyu6/subnet-doctor/blob/main/docs/demo/subnet-doctor-demo.mp4) · [download from release v0.1.0](https://github.com/mrwahyu6/subnet-doctor/releases/download/v0.1.0/subnet-doctor-demo.mp4)
+
 **Read-only health checks, weight-copy detection, Yuma-style vtrust estimates and snapshot diffs for any Bittensor subnet.**
 One command answers the questions subnet owners, validators and miners ask every day:
 *Are my validators still counted? Is someone copying weights? Why is my miner not earning? Who is next to be deregistered? What changed since the last tempo?*

@@ -34,7 +34,7 @@ Subnet owners, validators and miners lose emissions silently: a crashed validato
 None. Written from scratch during the hackathon; first commit 6 Dec 2026.
 
 ## Links
-- GitHub repo: <PLACEHOLDER — https://github.com/OWNER/subnet-doctor>
-- Demo video: <PLACEHOLDER — YouTube/Loom URL>
-- Pitch / go-to-market: docs/pitch.md in the repo (<PLACEHOLDER — link to file on GitHub>)
+- GitHub repo: https://github.com/mrwahyu6/subnet-doctor
+- Demo video: https://github.com/mrwahyu6/subnet-doctor/blob/main/docs/demo/subnet-doctor-demo.mp4 (also release asset: https://github.com/mrwahyu6/subnet-doctor/releases/download/v0.1.0/subnet-doctor-demo.mp4)
+- Pitch / go-to-market: docs/pitch.md in the repo (https://github.com/mrwahyu6/subnet-doctor/blob/main/docs/pitch.md)
 - Team: <PLACEHOLDER — HackQuest profile>

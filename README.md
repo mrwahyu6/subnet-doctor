@@ -18,7 +18,7 @@ One command answers the questions subnet owners, validators and miners ask every
 ## Quickstart
 
 ```bash
-git clone https://github.com/OWNER/subnet-doctor && cd subnet-doctor
+git clone https://github.com/mrwahyu6/subnet-doctor && cd subnet-doctor
 python -m venv .venv && . .venv/bin/activate
 pip install -e '.[live,dev]'          # drop "live" for offline-only use
 

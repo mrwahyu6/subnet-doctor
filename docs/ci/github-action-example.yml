@@ -9,5 +9,5 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install "subnet-doctor[live] @ git+https://github.com/OWNER/subnet-doctor"
+      - run: pip install "subnet-doctor[live] @ git+https://github.com/mrwahyu6/subnet-doctor"
       - run: subnet-doctor check --netuid ${{ vars.NETUID || 1 }} -f md --fail-on error >> "$GITHUB_STEP_SUMMARY"
